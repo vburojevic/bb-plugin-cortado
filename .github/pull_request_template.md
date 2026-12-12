@@ -22,6 +22,7 @@ For Cortado, capture Cortado in bb's Light and Dark modes, Cortado Dark and Cort
 ## How it was tested
 
 - [ ] `npm run typecheck`
+- [ ] `npm test`
 - [ ] `npm run check` (contrast)
 - [ ] `npm run build` leaves no diff
 - [ ] Tried in a real bb (a dev instance, not the bb you work in)
